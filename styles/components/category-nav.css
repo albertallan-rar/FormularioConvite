@@ -1,0 +1,29 @@
+.category-nav {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.category-btn {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: var(--shape-button);
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  color: var(--text-body);
+  font: 400 var(--font-body-sm);
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.category-btn:hover {
+  background: var(--shape-hover);
+}
+
+.category-btn:active,
+.category-btn.active {
+  background: var(--shape-button);
+  border-color: var(--brand-light);
+  color: var(--text-heading);
+}
+

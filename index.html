@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Formulário de Convite</title>
+    <link rel="stylesheet" href="styles/index.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside>
+        <div class="aside-container">
+          <img
+            class="aside-background"
+            src="assets/images/Background.svg"
+            alt=""
+          />
+
+          <header>
+            <img src="assets/images/Logo.svg" alt="" />
+            <h1>Festivite</h1>
+            <span>Crie um convite digital para o seu evento</span>
+          </header>
+        </div>
+      </aside>
+      <main>
+        
+
+        <h1>Crie seu convite</h1>
+
+        
+        <fieldset class="eventInfo">
+          <header>
+            <img src="assets/icons/calendar.png" alt="" />
+            <legend>Sobre o evento</legend>
+          </header>
+
+          <div class="input-wrapper">
+            <label for="">Título</label>
+            <input type="text" placeholder="Nome do evento" required />
+          </div>
+          <div class="flex">
+            <div class="input-wrapper flex-1">
+              <label for="">Início</label>
+              <input type="datetime-local" />
+            </div>
+            <div class="input-wrapper flex-1">
+              <label for="">Fim</label>
+              <input type="datetime-local" />
+            </div>
+          </div>
+          <div class="flex">
+            <div class="segmented-control-wrapper flex-1">
+              <label>Tipo</label>
+
+              <div class="segmented-control">
+                <label>
+                  <input type="radio" name="tipo" />
+                  <div>
+                    <img src="assets/icons/building-2.png" alt="" />
+                    <span>Presencial</span>
+                  </div>
+                </label>
+
+                <label>
+                  <input type="radio" name="tipo" />
+                  <div>
+                    <img src="assets/icons/video.png" alt="" />
+                    <span>Online</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+            <div class="input-wrapper flex-1">
+              <label for="">Local</label>
+              <input type="text" placeholder="Link ou Endereço" />
+            </div>
+          </div>
+          <div class="input-wrapper">
+            <label for="">Descrição</label>
+            <textarea
+              name="description"
+              id="description"
+              cols="30"
+              rows="5"
+              placeholder="Escreva sobre os detalhes do evento"
+            ></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset class="customization">
+          <header>
+            <img src="assets/icons/paintbrush-vertical.png" alt="" />
+            <legend>Personalização</legend>
+          </header>
+          <div class="option-group-wrapper">
+            <label for="">Cor Principal</label>
+            <div class="option-group-inner">
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--brand-light)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-navy)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-purple)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-fuschia)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-pink)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--feedback-danger)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-orange)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-yellow)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-lime)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-green)"
+              />
+              <input
+                class="color-option"
+                type="radio"
+                name="color"
+                style="background: var(--accent-cyan)"
+              />
+            </div>
+          </div>
+          <div class="theme-grid">
+            <label class="theme-card">
+              <input type="radio" name="theme" checked />
+
+              <img src="assets/images/Image.png" alt="" />
+              <span>Aniversário</span>
+            </label>
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-1.png" alt="" />
+              <span>Infantil</span>
+            </label>
+
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-2.png" alt="" />
+              <span>Formatura</span>
+            </label>
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-3.png" alt="" />
+              <span>Casamento</span>
+            </label>
+
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-4.png" alt="" />
+              <span>Chá de bebê</span>
+            </label>
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-5.png" alt="" />
+              <span>Chá de panela</span>
+            </label>
+
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-6.png" alt="" />
+              <span>Carnaval</span>
+            </label>
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-7.png" alt="" />
+              <span>Páscoa</span>
+            </label>
+
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-8.png" alt="" />
+              <span>São João</span>
+            </label>
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-9.png" alt="" />
+              <span>Halloween</span>
+            </label>
+
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-10.png" alt="" />
+              <span>Natal</span>
+            </label>
+
+            <label class="theme-card">
+              <input type="radio" name="theme" />
+
+              <img src="assets/images/Image-11.png" alt="" />
+              <span>Outro</span>
+            </label>
+          </div>
+          <div class="style-cover-section">
+            <div class="style-wrapper">
+              <label>Estilo</label>
+              <div class="toggle-wrapper">
+                
+                <label class="toggle-switch">
+                  <input type="checkbox" checked />
+                  <span class="toggle-slider"></span>
+                </label>
+                <span>Escuro</span>
+              </div>
+            </div>
+            <div class="cover-photo-wrapper">
+              <label>Foto de capa</label>
+              <div class="file-upload-wrapper">
+                <label class="file-upload-btn">
+                  <input type="file" accept="image/*" />
+                  <img src="assets/icons/upload.png" alt="" />
+                  <span>Selecionar</span>
+                </label>
+                <span class="file-name">Nenhum arquivo selecionado</span>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="contact-data">
+          <header>
+            <img src="assets/icons/contact.png" alt="" />
+            <legend>Dados para contato</legend>
+          </header>
+
+          <div class="input-wrapper">
+            <label for="name">Nome</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Nome completo"
+              required
+            />
+            <div class="error">
+              <img src="assets/icons/circle-alert.png" alt="" />
+              <span>Campo obrigatório</span>
+            </div>
+          </div>
+
+          <div class="flex">
+            <div class="input-wrapper flex-1">
+              <label for="email">E-mail</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="exemplo@email.com"
+              />
+            </div>
+            <div class="input-wrapper flex-1">
+              <label for="phone">Telefone</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="(99) 99999-9999"
+              />
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="terms-section">
+          <label class="checkbox-wrapper">
+            <input type="checkbox" checked />
+            <span class="checkbox-custom"></span>
+            <span class="checkbox-label">
+              Li e concordo com os
+              <a href="#" class="link">Termos e Condições</a> e com a
+              <a href="#" class="link">Política de Privacidade</a>
+            </span>
+          </label>
+
+          <label class="checkbox-wrapper">
+            <input type="checkbox" />
+            <span class="checkbox-custom"></span>
+            <span class="checkbox-label">
+              Aceito receber atualizações e promoções por e-mail
+            </span>
+          </label>
+
+          <label class="checkbox-wrapper">
+            <input type="checkbox" />
+            <span class="checkbox-custom"></span>
+            <span class="checkbox-label">
+              Aceito receber atualizações e promoções por SMS
+            </span>
+          </label>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <span>Gerar convite</span>
+          <img src="assets/icons/ticket.png" alt="" />
+        </button>
+      </main>
+    </div>
+  </body>
+</html>

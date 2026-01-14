@@ -1,0 +1,45 @@
+@import url(components/index.css);
+
+fieldset {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2.5rem;
+
+  header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    padding-bottom: 26px;
+
+    img {
+      width: 24px;
+      height: 24px;
+      object-fit: cover;
+    }
+
+    legend {
+      font: var(--font-heading-sm);
+      color: var(--text-heading);
+    }
+  }
+}
+
+.style-cover-section {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.style-cover-section > div {
+  flex: 1;
+}
+
+.terms-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}

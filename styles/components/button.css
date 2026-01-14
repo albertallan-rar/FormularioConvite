@@ -1,0 +1,30 @@
+.submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 1rem 2rem;
+  margin-top: 2rem;
+  background: var(--brand-light);
+  border: none;
+  border-radius: 8px;
+  color: var(--text-heading);
+  font: 600 var(--font-body-md);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background: var(--brand-mid);
+}
+
+.submit-btn:active {
+  background: var(--brand-dark);
+}
+
+.submit-btn img {
+  width: 20px;
+  height: 20px;
+}
+

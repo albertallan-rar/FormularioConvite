@@ -1,0 +1,90 @@
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+
+  & label {
+    color: var(--text-body);
+    font: 400 var(--font-body-xs);
+
+    margin-bottom: 12px;
+  }
+}
+
+input,
+textarea {
+  appearance: none;
+  -webkit-appearance: none;
+
+  border: 1px solid var(--input-stroke);
+  outline: none;
+  box-shadow: none;
+
+  background: var(--input-base);
+  padding: 13px 16px;
+  color: var(--text-body);
+  font: var(--font-body-md);
+
+  border-radius: 8px;
+  transition: border-color 0.2s;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--input-placeholder);
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+input[type="date"]:focus-within {
+  border: 1px solid var(--brand-light);
+  outline: none;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  background: url(../../assets/icons/calendar-03.png) center/contain;
+  right: 1rem;
+  width: 1.25rem;
+  height: 1.25rem;
+
+  font: 400 var(--font-body-md);
+}
+
+input {
+  &:invalid:not(:focus):not(:placeholder-shown) {
+    border: 1px solid var(--feedback-danger);
+  }
+
+  &[required]:invalid:not(:focus) {
+    border: 1px solid var(--feedback-danger);
+  }
+
+  &[required] + .error {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+
+    font: var(--font-body-sm);
+    color: var(--feedback-danger);
+
+    margin-top: 0.25rem;
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  &[required]:invalid:not(:focus) + .error {
+    display: flex;
+  }
+
+  &:focus + .error {
+    display: none;
+  }
+
+  &:valid + .error {
+    display: none;
+  }
+}
